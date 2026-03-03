@@ -1,0 +1,2 @@
+series_name,series_description,venue_name,venue_address,venue_city,venue_postal_code,venue_country,online_event,currency,private,ticket_name,ticket_price,ticket_quantity,ticket_description,occurrence_dates,occurrence_start_times,occurrence_end_times,status
+Weekly Yoga Class,"Relaxing yoga for all levels",Community Hall,"10 Main St",London,W1A 1AB,GB,FALSE,GBP,FALSE,Class Pass,12.00,30,Single session,"2025-09-01;2025-09-08;2025-09-15","18:00;18:00;18:00","19:30;19:30;19:30",draft
